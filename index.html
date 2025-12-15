@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <form id="myForm" onsubmit="formSubmit(event)">
+
+        <div>
+            <label for="name">Dicci il tuo nome</label>
+            <input type="text" name="name" id="name" required minlength="3">
+        </div>
+
+        <div>
+            <label for="surname">e il tuo cognome</label>
+            <input type="text" name="surname" id="surname" required minlength="3">
+        </div>
+
+        <div>
+            <label for="gender">quale è il tuo sesso?</label>
+            <select name="gender" id="gender">
+                <option value="null"></option>
+                <option value="male">Maschio</option>
+                <option value="female">Femmina</option>
+                <option value="è una persona molto confusa">Altro</option>
+            </select>
+        </div>
+        <button type="submit">Pigia!</button>
+    </form>
+    <h2>
+        Cerca un Pokemon
+    </h2>
+        <form id="pokeform" onsubmit="getPokemon(event)">
+            <!-- <div> -->
+                <label for="search-string">Nome del Pokemon</label>
+                <input type="text" name="search-string" id="search-string" required minlength="3" placeholder="Nome del Pokemon">
+            <!-- </div> -->
+            
+            <button type="submit">Cerca</button>
+        </form>
+        <div id="pokemon-container">
+
+        </div>
+
+        <!-- <input type="text">
+        <input type="text">
+        <button type="submit">Pigia!</button>
+        <input type="text" name="" id="">
+        <input type="number" name="" id="">
+        <input type="checkbox" name="" id="">
+        <input type="time" name="" id="">
+        <input type="datetime" name="" id="">
+        <input type="date" name="" id="">
+        <input type="color" name="" id="">
+        <input type="file" name="" id="">
+        <textarea name="" id=""></textarea>
+        <select name="" id="">
+            <option value="">Oh yeah!</option>
+            <option value="">OHHHHYEAHH!</option>
+        </select> -->
+
+    </form>
+
+</body>
+<script src="./app.js"></script>
+
+</html>
